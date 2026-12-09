@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bubu_books</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lavishly+Yours&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+
+  <body>
+    <div class="nav">
+      <h1>Bubbu Books</h1>
+    </div>
+
+    <div class="main_content">
+      <div class="container">
+        <h4>Rich Dad Poor Dad</h4>
+        <h6>Robert</h6>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia, nulla rerum, ea velit dolor laudantium pariatur ullam ab praesentium beatae libero ipsam excepturi, optio placeat laboriosam inventore. Quos assumenda ab id, dolor atque praesentium magnam asperiores enim tempore voluptas illum commodi accusantium dignissimos fugit quia debitis ad corporis iusto amet!</p>
+        <button onclick="del(event)" class="can_btn" >Cancel</button>
+      </div>
+    </div>
+
+   
+    <div class="overlay"></div>
+    <div class="books hide">
+      <h2>Add Book</h2>
+      <form>
+        <input type="text" name="" id="title" placeholder="Book title">
+        <input type="text" name="" id="author" placeholder="Book Author">
+        <input type="text" name="" id="desc" placeholder="Short Description">
+        <button id="plus">ADD</button>
+        <button id="minus">CANCEL</button>
+      </form>
+      
+    </div>
+    
+    <button id="btn">+</button>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+
